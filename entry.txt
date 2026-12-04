@@ -1,0 +1,1 @@
+Fixed: rain now falls on crops instead of on people who just washed their cars. Known issue: Mondays still ship every week.
